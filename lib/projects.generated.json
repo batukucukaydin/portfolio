@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-12-05T11:43:12.002Z",
+  "source": "https://github.com/batukucukaydin",
+  "projects": [
+    {
+      "id": "race-energy-orchestrator",
+      "repo": "race-energy-orchestrator",
+      "index": "001",
+      "kicker": "Predictive hybrid energy management",
+      "titleLines": [
+        "Race Energy",
+        "Orchestrator"
+      ],
+      "summary": "A predictive energy strategy and clipping analysis system for hybrid race cars — simulation, telemetry and lap-by-lap strategy in one pipeline.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "FastF1",
+        "NumPy",
+        "pandas",
+        "Plotly"
+      ],
+      "caption": "001_Race Energy Orchestrator",
+      "href": "https://github.com/batukucukaydin/race-energy-orchestrator",
+      "visual": "race",
+      "layout": "stacked",
+      "aspect": "aspect-[4/3] sm:aspect-[21/9] max-h-[560px]",
+      "private": false,
+      "stars": 0,
+      "updatedAt": "2026-12-02T17:04:04Z"
+    },
+    {
+      "id": "relay",
+      "repo": "relay",
+      "index": "002",
+      "kicker": "Evidence-verified repository intelligence",
+      "titleLines": [
+        "Relay"
+      ],
+      "summary": "An evidence-verified repository intelligence app that turns bounded GitHub activity into auditable engineering reports through a typed LangGraph workflow.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Gemini",
+        "React"
+      ],
+      "caption": "002_Relay",
+      "href": "https://github.com/batukucukaydin/relay",
+      "visual": "relay",
+      "layout": "media-left",
+      "aspect": "aspect-[4/5] max-h-[560px]",
+      "private": false,
+      "stars": 0,
+      "updatedAt": "2026-12-02T19:18:48.000Z"
+    },
+    {
+      "id": "localdeck",
+      "repo": "LocalDesk",
+      "index": "003",
+      "kicker": "Local-first developer tooling",
+      "titleLines": [
+        "LocalDeck"
+      ],
+      "summary": "A desktop app that maps everything running on localhost — ports, processes, projects and Docker containers, discovered in one sweep.",
+      "stack": [
+        "Rust",
+        "Tauri",
+        "React",
+        "TypeScript",
+        "Docker"
+      ],
+      "caption": "003_LocalDeck",
+      "href": "https://github.com/batukucukaydin/LocalDesk",
+      "visual": "localdeck",
+      "layout": "media-right",
+      "aspect": "aspect-[4/3] sm:aspect-[16/10]",
+      "private": false,
+      "stars": 1,
+      "updatedAt": "2026-08-22T21:10:42Z"
+    }
+  ]
+}
